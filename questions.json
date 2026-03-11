@@ -1,0 +1,378 @@
+{
+  "heading": "SE6Types Of Quadrilaterals",
+  "topics": [
+    {
+        "heading": "Types Of Quadrilaterals",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which quadrilateral can have only one right angle?"],
+    "options": [
+      { "text": "Parallelogram" },
+      { "text": "Trapezium" },
+      { "text": "Rhombus" },
+      { "text": "None of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["In a kite, one pair of opposite angles is four times the other pair. Find the larger angle."],
+    "options": [
+      { "text": "135°" },
+      { "text": "140°" },
+      { "text": "144°" },
+      { "text": "150°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["If a rhombus has one angle of 60°, then its opposite angle is:"],
+    "options": [
+      { "text": "30°" },
+      { "text": "90°" },
+      { "text": "120°" },
+      { "text": "60°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["A quadrilateral has all sides equal but its angles are not 90°. It must be a:"],
+    "options": [
+      { "text": "Square" },
+      { "text": "Rhombus" },
+      { "text": "Trapezium" },
+      { "text": "Kite" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["If w=115°, find x, y and z, respectively."],
+    "options": [
+      { "text": "65°, 115°, and 60°" },
+      { "text": "60°, 115°, and 65°" },
+      { "text": "65°, 115°, and 65°" },
+      { "text": "55°, 105°, and 65°" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which quadrilateral can be both a rectangle and a rhombus at the same time?"],
+    "options": [
+      { "text": "Trapezium" },
+      { "text": "Kite" },
+      { "text": "Square" },
+      { "text": "Parallelogram" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["In a rhombus, one angle is 50° more than the smallest angle. Find the largest angle."],
+    "options": [
+      { "text": "115°" },
+      { "text": "120°" },
+      { "text": "125°" },
+      { "text": "130°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["If x=121°, find z."],
+    "options": [
+      { "text": "110°" },
+      { "text": "51°" },
+      { "text": "121°" },
+      { "text": "59°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["A parallelogram whose diagonals are perpendicular but not equal is a:"],
+    "options": [
+      { "text": "Rhombus" },
+      { "text": "Rectangle" },
+      { "text": "Square" },
+      { "text": "Trapezium" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["A quadrilateral has diagonals of lengths 6 cm and 8 cm that bisect each other perpendicularly. What is the quadrilateral?"],
+    "options": [
+      { "text": "Square" },
+      { "text": "Rectangle" },
+      { "text": "Rhombus" },
+      { "text": "Trapezium" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A polygon has the following properties:",
+      "<br>It has two pairs of equal sides.",
+      " It has two pairs of parallel sides.",
+      " All of its angles are right angles.",
+      "<br>Which of the following shapes could be the shape described?"
+    ],
+    "options": [
+      { "text": "A) Quadrilateral" },
+      { "text": "B) Square" },
+      { "text": "C) Rectangle " },
+      { "text": "Both B and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["PQRS is a square, and diagonal PR is drawn. What is the measure of ∠QPR?"],
+    "options": [
+      { "text": "35°" },
+      { "text": "40°" },
+      { "text": "45°" },
+      { "text": "50°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["One angle of a parallelogram is 30° less than twice the smallest angle. Find the largest angle."],
+    "options": [
+      { "text": "100°" },
+      { "text": "110°" },
+      { "text": "120°" },
+      { "text": "130°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Find the measure of a and b in the following trapezium.<br>a = ______ degrees, b = ______ degrees"],
+    "input": ["",""],
+    "answer": ["64","116"],
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [" If b measures 63 degrees then a measures______ degrees"],
+    "input": [""],
+    "answer": ["63"],
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["In a trapezium, one angle is three times its adjacent angle. If they are adjacent angles between parallel, find the larger angle among these two angles.<br> ______ degrees"],
+    "input": [""],
+    "answer": ["135"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["From the given parallelogram calculate w + z.<br> ______ degrees"],
+    "input": [""],
+    "answer": ["230"],
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["From the given parallelogram calculate w.<br> ______ degrees"],
+    "input": [""],
+    "answer": ["135"],
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 19,
+    "question": ["The value of z =  ______.______ m"],
+    "input": ["",""],
+    "answer": ["0","06"],
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 20,
+    "question": [" In the above parallelogram, a + b = 75. The value of z is ______ units."],
+    "input": [""],
+    "answer": ["11"],
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 21,
+    "question": ["In the above square if the measure of angle z is 75 degrees, the measure of y is ______ degrees"],
+    "input": [""],
+    "answer": ["120"],
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 22,
+    "question": ["The measure is “b” in the trapezium given below is ______ degrees"],
+    "input": [""],
+    "answer": ["70"],
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 23,
+    "question": ["In the given parallelogram, a = 155° and b = 75°. Find the angle indicated."],
+    "options": [
+      { "text": "100°" },
+      { "text": "90°" },
+      { "text": "80°" },
+      { "text": "70°" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 24,
+    "question": ["In the given parallelogram, y = 150° and z = 60°. Find the angle indicated."],
+    "options": [
+      { "text": "100°" },
+      { "text": "90°" },
+      { "text": "80°" },
+      { "text": "70°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 25,
+    "question": ["In the given parallelogram, y = 150° and z = 50°. Work out the angle indicated."],
+    "options": [
+      { "text": "90°" },
+      { "text": "80°" },
+      { "text": "110°" },
+      { "text": "120°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 26,
+    "question": ["Find the angle indicated."],
+    "options": [
+      { "text": "75°" },
+      { "text": "100°" },
+      { "text": "105°" },
+      { "text": "75°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 27,
+    "question": ["Find the angle indicated."],
+    "options": [
+      { "text": "85°" },
+      { "text": "99°" },
+      { "text": "107°" },
+      { "text": "110°" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 28,
+    "question": ["The adjacent interior angles of a parallelogram are (4x − 20)° and (6x − 40)°.<br> Find the angles of the parallelogram."],
+    "options": [
+      { "text": "80°, 100°, 80°, 100°" },
+      { "text": "76°, 104°, 76°, 104°" },
+      { "text": "60°, 120°, 60°, 120°" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 29,
+    "question": ["The adjacent interior angles of a parallelogram are (5x − 25)° and (3x + 5)°.<br> Find the angles of the parallelogram."],
+    "options": [
+      { "text": "75°, 105°, 75°, 105°" },
+      { "text": "80°, 100°, 80°, 100°" },
+      { "text": "70°, 110°, 70°, 110°" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": ["Angles of quadrilateral ABCD taken in order are in the ratio 4 : 5 : 6 : 9.<br> Then ABCD is:"],
+    "options": [
+      { "text": "Rhombus" },
+      { "text": "Parallelogram" },
+      { "text": "Trapezium" },
+      { "text": "None of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 31,
+    "question": ["The angles of quadrilateral PQRS taken in order are in the ratio 2 : 5 : 4 : 7.<br> What is PQRS?"],
+    "options": [
+      { "text": "Rhombus" },
+      { "text": "Parallelogram" },
+      { "text": "Trapezium" },
+      { "text": "Kite" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 32,
+    "question": ["In the given parallelogram, y = 130° and z = 75°.<br> Find the angle indicated."],
+    "options": [
+      { "text": "55°" },
+      { "text": "65°" },
+      { "text": "75°" },
+      { "text": "85°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 33,
+    "question": ["In the given parallelogram, a = 160° and z = 55°.<br> Find the angle indicated."],
+    "options": [
+      { "text": "25°" },
+      { "text": "35°" },
+      { "text": "45°" },
+      { "text": "55°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 34,
+    "question": ["Workout the angle indicated."],
+    "options": [
+      { "text": "105°" },
+      { "text": "195°" },
+      { "text": "200°" },
+      { "text": "225°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 35,
+    "question": ["Workout the angle indicated."],
+    "options": [
+      { "text": "85°" },
+      { "text": "95°" },
+      { "text": "105°" },
+      { "text": "75°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  }
+]
+
+
+
+      }
+  ]
+}
